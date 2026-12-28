@@ -1,26 +1,23 @@
-# My Data Portfolio Website
+# Portfolio website
 
-This repository contains the source code for my professional data portfolio, hosted on GitHub Pages.
+Source for my data portfolio: [chidex-coder.github.io](https://chidex-coder.github.io)
 
-## Live Site
+## How it's built
 
-** [View Portfolio](https://chidex-coder.github.io) **
+A single page, hosted on GitHub Pages and built with Jekyll. There are no external scripts or trackers.
 
-## Technologies Used
+- `index.md`: tells Jekyll which layout to use for the home page
+- `_layouts/portfolio.html`: the page itself, including its text, styles and chart
+- `assets/`: portrait and font
+- `images/C.V.pdf`: the CV that visitors download
 
-- GitHub Pages for hosting
-- Jekyll for static site generation
-- GitHub-flavored Markdown for content
+## How to update
 
-## How to Update
+- **Text or projects:** edit `_layouts/portfolio.html`.
+- **CV:** upload a new PDF with the same name, `C.V.pdf`, to `images/`.
 
-1. Edit the Markdown files in this repository
-2. Commit and push changes
-3. GitHub Pages automatically rebuilds the site (takes 1-2 minutes)
+GitHub Pages rebuilds the site a minute or two after each commit.
 
-## Project Structure
+## Data and font
 
-- `_config.yml` - Site configuration
-- `index.md` - Homepage content
-- `projects/` - Example Project details page
-- `images/` - Images and static files
+The chart uses the data in [CO2-Emissions-and-Renewable-Energy](https://github.com/chidex-coder/CO2-Emissions-and-Renewable-Energy). The font is Schibsted Grotesk, under the SIL Open Font License.
